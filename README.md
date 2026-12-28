@@ -20,7 +20,7 @@ Analysis of customer behavior, retention, and lifetime value for an e-commerce c
 
 **📈 Visualization:**
 
-<img src = "images/1_customer_segementation.png" width=50%>
+<img src = "images/1_customer_segmentation.png" width=50%>
 
 
 📊 **Key Findings:**
@@ -54,17 +54,6 @@ Analysis of customer behavior, retention, and lifetime value for an e-commerce c
 - Value extracted from customers is decreasing over time and needs further investigation.
 - In 2023 we saw a drop in number of customers acquired, which is concerning.
 - With both lowering LTV and decreasing customer acquisition, the company is facing a potential revenue decline
-
-{Repeat for each analysis approach}
-
-## Strategic Recommendations
-
-1. {Insert strategic recommendation here}
-
-## Technical Details
-- **Database: PostgreSQL**
-- **Analysis Tools: PostgreSQL**
-- **Visualization: ChatGPT**
 
 ### 3. Customer Retention
 🖥️ Query: [3_retention_analysis](/3_retention_analysis.sql)
