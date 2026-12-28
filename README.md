@@ -57,6 +57,7 @@ Analysis of customer behavior, retention, and lifetime value for an e-commerce c
 
 ### 3. Customer Retention
 🖥️ Query: [3_retention_analysis](/3_retention_analysis.sql)
+
 **📈 Visualization:**
 
 <img src ="images/3_customer_retention_bar.jpeg" alt="Customer Churn by Cohort Year" style="width: 50%; height: auto;">
