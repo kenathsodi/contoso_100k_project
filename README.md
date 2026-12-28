@@ -20,7 +20,7 @@ Analysis of customer behavior, retention, and lifetime value for an e-commerce c
 
 **📈 Visualization:**
 
-<img src = "/Users/kenath/Library/DBeaverData/workspace6/contoso_100k_project/images/1_customer_segementation.png" width=50%>
+<img src = "images/1_customer_segementation.png" width=50%>
 
 
 📊 **Key Findings:**
