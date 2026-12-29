@@ -30,7 +30,7 @@ Analysis of customer behavior, retention, and lifetime value for an e-commerce c
 
 💡 **Business Insights:**
 - High-value (66% of revenue): Offer premium membership program to 12,372 VIP customers, as losing one customer significantly impacts revenue
-- Mid-Value (32% revenue): Create upgrade paths through personalized promotion, with potential $66.6M → $135.4M revenue opportunity
+- Mid-Value (32% revenue): Create upgrade paths through personalized promotion
 - Low-Value (2% revenue): Design re-engagement campaigns and price-sensitive promotions to increase purchase frequency
 ### 2. Cohort Analysis
 - Tracked revenue and customer count per cohorts
@@ -41,7 +41,8 @@ Analysis of customer behavior, retention, and lifetime value for an e-commerce c
 
 **📈 Visualization:**
 
-![Cohort Analysis](/images/2_cohort_analysis.png)
+<img src ="images/2_cohort_analysis.png" alt="Customer Revenue by First Purchase Year" style="width: 50%; height: auto;">
+
 
 📊 **Key Findings:**
 
@@ -60,7 +61,7 @@ Analysis of customer behavior, retention, and lifetime value for an e-commerce c
 
 **📈 Visualization:**
 
-<img src ="images/3_customer_retention_bar.jpeg" alt="Customer Churn by Cohort Year" style="width: 50%; height: auto;">
+<img src ="images/3_customer_churn_cohort_year.png" alt="Customer Churn by Cohort Year" style="width: 50%; height: auto;">
 
 📊 **Key Findings:**
 
@@ -69,7 +70,7 @@ Analysis of customer behavior, retention, and lifetime value for an e-commerce c
 - Newer cohorts (2022 - 2023) show similar churn trajectories, signaling that without intervention, future cohorts will follow the same pattern.
 
 💡 **Business Insights:**
-- Strengthen early engagement strategies to target the first 1-2 years with onboarding incentives, loyalty rewards, and personalized offers to imporve long-term retention.
+- Strengthen early engagement strategies to target the first 1-2 years with onboarding incentives, loyalty rewards, and personalized offers to improve long-term retention.
 - Re-engage high-value churned customers by focusing on targeted win-back campaigns rather than broad retention efforts, as reactivating valuable users may yield higher ROI.
 - Predict & preempt churn risk and use customer-specific warning indicators to proactively intervene with at-risk users before they lapse.
 
@@ -93,5 +94,5 @@ Analysis of customer behavior, retention, and lifetime value for an e-commerce c
 
 ## Technical Details
 - **Database: PostgreSQL**
-- **Analysis Tools: PostgreSQL**
-- **Visualization: Gemini, Power BI**
+- **Analysis Tools: PostgreSQL, DBeaver**
+- **Visualization: ChatGPT, Power BI**
